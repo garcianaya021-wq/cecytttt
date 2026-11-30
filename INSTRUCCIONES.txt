@@ -1,0 +1,5 @@
+IMPORTANTE: Esta carpeta contiene la versión corregida. Antes de reemplazar tu carpeta actual, conserva una copia de seguridad.
+Abre app.js y confirma que SUPABASE_URL y SUPABASE_ANON_KEY son los de tu proyecto Supabase.
+La clave publishable/anon puede estar en frontend; nunca pegues service_role.
+Ejecuta database/supabase.sql en SQL Editor. El script no borra registros.
+Ejecuta public/index.html con Live Server.

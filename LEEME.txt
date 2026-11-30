@@ -1,0 +1,11 @@
+IMÁGENES DE CECyTO VIAL
+Todas las imágenes se guardan en esta carpeta.
+
+portada.jpg                 Banner principal CECyTEM Villa Victoria (ya incluido).
+logo-cecytem.png             Recorte del logotipo institucional (ya incluido).
+mascota-saludando.png        Sticker de mascota saludando (ya incluido).
+mascota-frontal.png          Sticker frontal (ya incluido).
+mascota-cercana.png          Sticker de mascota (ya incluido).
+mascota-lateral.png          Sticker lateral (ya incluido).
+
+Para añadir fotografías de señales, vehículos o seguridad vial, guárdalas aquí y enlázalas desde public/index.html.
